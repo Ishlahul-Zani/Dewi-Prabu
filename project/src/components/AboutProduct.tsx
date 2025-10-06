@@ -91,7 +91,7 @@ export default function AboutProduct() {
               </div>
 
               <div className="border-l-4 border-blue-500 pl-6">
-                <h3 className="text-xl font-bold text-gray-800 mb-2">Personal Care</h3>
+                <h3 className="text-xl font-bold text-gray-800 mb-2">Home Care</h3>
                 <p className="text-gray-600 mb-2">
                   <strong>Bananique:</strong> Sabun cuci piring yang mengandung ekstrak kulit pisang, menjadikan bananique sebagai sabun cuci piring alami
                   yang ramah lingkungan.
@@ -109,7 +109,7 @@ export default function AboutProduct() {
               <div className="border-l-4 border-purple-500 pl-6">
                 <h3 className="text-xl font-bold text-gray-800 mb-2">Fashion & Lifestyle</h3>
                 <p className="text-gray-600 mb-2">
-                  <strong>Sunbana Leaf & Banaleaf Craft:</strong> Aksesori fesyen berkelanjutan yang terbuat dari serat dan daun pisang,
+                  <strong>Sunbana Leaf & Banaleaf Craft:</strong> Aksesori fesyen berkelanjutan yang terbuat dari serat pelepah pisang,
                   memadukan keahlian tradisional dengan desain modern.
                 </p>
               </div>
