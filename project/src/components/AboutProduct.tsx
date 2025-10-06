@@ -127,7 +127,7 @@ export default function AboutProduct() {
 
             <div className="grid grid-cols-1 md:grid-cols-3 gap-6 max-w-4xl mx-auto">
               <a
-                href="https://wa.me/6281234567890"
+                href="https://wa.me/6287821803576"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="flex flex-col items-center justify-center bg-white/10 backdrop-blur-sm rounded-xl p-6 hover:bg-white/20 transition-all duration-300 group"
@@ -153,7 +153,7 @@ export default function AboutProduct() {
               </a>
 
               <a
-                href="https://shopee.co.id/dewiprabu"
+                href="https://s.shopee.co.id/50QDomQX9X?share_channel_code=1"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="flex flex-col items-center justify-center bg-white/10 backdrop-blur-sm rounded-xl p-6 hover:bg-white/20 transition-all duration-300 group"
