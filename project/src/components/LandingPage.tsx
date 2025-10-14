@@ -11,14 +11,20 @@ interface LandingPageProps {
   onCategorySelect: (category: CategoryType) => void;
 }
 
-export default function LandingPage({ 
-  products, 
-  filteredProducts, 
-  activeCategory, 
+export default function LandingPage({
+  products,
+  filteredProducts,
+  activeCategory,
   onProductClick,
-  onCategorySelect 
+  onCategorySelect
 }: LandingPageProps) {
-  const displayProducts = filteredProducts.length > 0 ? filteredProducts : products;
+  // Kalau ada hasil pencarian, tampilkan filteredProducts
+  // Kalau tidak ada hasil, cek apakah memang user sedang mencari
+  const displayProducts = filteredProducts.length > 0
+    ? filteredProducts
+    : [];
+
+  const isSearching = filteredProducts.length === 0; // kondisi hasil kosong
 
   return (
     <div className="min-h-screen bg-gray-50">
@@ -60,29 +66,31 @@ export default function LandingPage({
       <div className="container mx-auto px-4 py-12">
         <div className="mb-8">
           <h2 className="text-3xl font-bold text-gray-800 mb-2">
-            {activeCategory 
+            {activeCategory
               ? `${categories.find(c => c.id === activeCategory)?.name} Products`
               : 'All Products'
             }
           </h2>
           <p className="text-gray-600">
-            {displayProducts.length} product{displayProducts.length !== 1 ? 's' : ''} available
+            {filteredProducts.length} product{filteredProducts.length !== 1 ? 's' : ''} available
           </p>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
-          {displayProducts.map((product) => (
-            <ProductCard
-              key={product.id}
-              product={product}
-              onClick={onProductClick}
-            />
-          ))}
-        </div>
-
-        {filteredProducts.length === 0 && activeCategory && (
+        {/* Kalau produk ada */}
+        {displayProducts.length > 0 ? (
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
+            {displayProducts.map((product) => (
+              <ProductCard
+                key={product.id}
+                product={product}
+                onClick={onProductClick}
+              />
+            ))}
+          </div>
+        ) : (
+          // Kalau produk tidak ditemukan
           <div className="text-center py-12">
-            <p className="text-gray-500 text-lg">No products found in this category</p>
+            <p className="text-gray-500 text-lg font-medium">Produk Tidak Ditemukan</p>
           </div>
         )}
       </div>

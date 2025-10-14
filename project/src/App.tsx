@@ -13,14 +13,20 @@ function App() {
   const [searchQuery, setSearchQuery] = useState<string>('');
 
   const filteredProducts = useMemo(() => {
-    let filtered = products;
+    // Kalau gak ada pencarian dan gak ada kategori aktif → tampilkan semua
+    if (!searchQuery && !activeCategory) return products;
 
-    // Filter by category
+    // Filter awal kosong
+    let filtered: Product[] = [];
+
+    // Filter berdasarkan kategori
     if (activeCategory) {
-      filtered = filtered.filter(product => product.category === activeCategory);
+      filtered = products.filter(product => product.category === activeCategory);
+    } else {
+      filtered = [...products];
     }
 
-    // Filter by search query
+    // Filter berdasarkan pencarian
     if (searchQuery) {
       filtered = filtered.filter(product =>
         product.name.toLowerCase().includes(searchQuery.toLowerCase()) ||
@@ -33,7 +39,7 @@ function App() {
 
   const relatedProducts = useMemo(() => {
     if (!selectedProduct) return [];
-    return products.filter(product => 
+    return products.filter(product =>
       product.category === selectedProduct.category && product.id !== selectedProduct.id
     );
   }, [selectedProduct]);
