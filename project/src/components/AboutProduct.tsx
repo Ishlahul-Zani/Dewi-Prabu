@@ -1,5 +1,10 @@
 import React from 'react';
-import { Leaf, Recycle, Heart, Award, MessageCircle, Instagram, ShoppingBag } from 'lucide-react';
+import { Leaf, Recycle, Heart, Award, Instagram} from 'lucide-react';
+import { FontAwesomeIcon } from '@fortawesome/react-fontawesome'
+import { faWhatsapp} from '@fortawesome/free-brands-svg-icons'
+import { SiShopee } from 'react-icons/si'
+
+
 
 export default function AboutProduct() {
   return (
@@ -133,7 +138,7 @@ export default function AboutProduct() {
                 className="flex flex-col items-center justify-center bg-white/10 backdrop-blur-sm rounded-xl p-6 hover:bg-white/20 transition-all duration-300 group"
               >
                 <div className="w-16 h-16 bg-white rounded-full flex items-center justify-center mb-4 group-hover:scale-110 transition-transform">
-                  <MessageCircle className="text-green-600" size={32} />
+                  <FontAwesomeIcon icon={faWhatsapp} className="text-green-600 text-4xl" />
                 </div>
                 <h3 className="text-xl font-bold mb-2">WhatsApp</h3>
                 <p className="text-sm opacity-90">Chat with us directly</p>
@@ -159,7 +164,7 @@ export default function AboutProduct() {
                 className="flex flex-col items-center justify-center bg-white/10 backdrop-blur-sm rounded-xl p-6 hover:bg-white/20 transition-all duration-300 group"
               >
                 <div className="w-16 h-16 bg-white rounded-full flex items-center justify-center mb-4 group-hover:scale-110 transition-transform">
-                  <ShoppingBag className="text-orange-600" size={32} />
+                  <SiShopee className="text-orange-500 text-4xl group-hover:text-orange-400 transition-colors" />
                 </div>
                 <h3 className="text-xl font-bold mb-2">Shopee</h3>
                 <p className="text-sm opacity-90">Shop our products</p>

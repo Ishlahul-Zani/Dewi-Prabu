@@ -19,7 +19,7 @@ export const products: Product[] = [
     name: 'Sendookies',
     category: 'food',
     description:
-      'Delicious banana-based cookies with a perfect blend of sweetness and crunch. Made from premium banana flour.',
+      'Cookies sehat MPASI berbahan dasar pisang, tekstur lembut, tanpa pengawet dengan extra madu. Bergizi, dan aman untuk bayi & balita.',
     image: '/WhatsApp Image 2025-09-29 at 22.00.53_1f8df654.jpg',
     brandColor: {
       primary: 'from-amber-400 to-orange-500',
@@ -32,7 +32,7 @@ export const products: Product[] = [
     name: 'GoldenBana',
     category: 'food',
     description:
-      'Premium dried banana chips with natural golden color. Crispy, healthy, and naturally sweet snack.',
+      'Bolu Pusang adalah kue lembut dengan aroma khas pisang raja bulu manis dan legit dengan toping chocochips.',
     image:
       '/Gemini_Generated_Image_oazdgcoazdgcoazd.png',
     brandColor: {
@@ -46,7 +46,7 @@ export const products: Product[] = [
     name: 'Econana',
     category: 'fertilizer',
     description:
-      'Organic fertilizer made from banana waste. Environmentally friendly and nutrient-rich for your plants.',
+      'Pupuk organik pelepah pisang, ramah lingkungan & menyburkan tanaman',
     image: '/econana.png',
     brandColor: {
       primary: 'from-green-500 to-emerald-600',
@@ -59,7 +59,7 @@ export const products: Product[] = [
     name: 'Bananique',
     category: 'soap',
     description:
-      'Natural soap infused with banana extract. Gentle on skin with moisturizing properties and pleasant aroma.',
+      'sabun alami dari kulit pisang, membersihkan noda membandel, aman tanpa bahan kimia berbahaya',
     image:
       '/sabun.png',
     brandColor: {
@@ -73,7 +73,7 @@ export const products: Product[] = [
     name: 'Grenana Flour',
     category: 'flour',
     description:
-      'High-quality banana flour perfect for baking and cooking. Gluten-free alternative with rich nutritional value.',
+      'Tepung pisang alami, bebas gluten, kaya serat & cocok untuk MPASI serta olahan sehat',
     image:
       '/tepung.png',
     brandColor: {
@@ -87,7 +87,7 @@ export const products: Product[] = [
     name: 'Sunbana Leaf',
     category: 'fashion',
     description:
-      'Eco-friendly fashion accessories made from banana leaves. Stylish, sustainable, and unique designs.',
+      'Topi hanmade pelepah pisang, nyaman dipakai & ramah lingkungan. Harga mulai 50-175k.',
     image:
       '/topi.png',
     brandColor: {
@@ -101,7 +101,7 @@ export const products: Product[] = [
     name: 'Banaleaf Craft',
     category: 'fashion',
     description:
-      'Handcrafted fashion items from banana fiber. Traditional techniques meet modern design aesthetics.',
+      'Keranjang anyaman eco-chic dari pelepah pisang. Harga mulai 50-175k',
     image:
       '/tas.png',
     brandColor: {
