@@ -23,7 +23,7 @@ export default function AboutProduct() {
             About <span className="text-yellow-300">Dewi Prabu</span> Products
           </h1>
           <p className="text-xl md:text-2xl max-w-3xl mx-auto drop-shadow-lg">
-            Temukan kisah di balik produk inovatif berbasis pisang Dewi Prabu dan komitmen kami terhadap keberlanjutan
+            Temukan kisah di balik produk inovatif berbasis pisang raja bulu dan komitmen kami terhadap keberlanjutan
           </p>
         </div>
       </div>

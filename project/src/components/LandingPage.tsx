@@ -42,7 +42,7 @@ export default function LandingPage({
             Welcome to <span className="text-yellow-300">Dewi Prabu</span>
           </h1>
           <p className="text-xl md:text-2xl mb-8 max-w-3xl mx-auto font-semibold drop-shadow-lg">
-            Desa Wirausaha Pisang Raja Bulu - Discover premium products made from sustainable banana-based materials
+            Desa Wirausaha Pisang Raja Bulu - Temukan kisah di balik produk inovatif berbasis pisang raja bulu
           </p>
           <div className="flex flex-wrap justify-center gap-4">
             {categories.map((category) => (
